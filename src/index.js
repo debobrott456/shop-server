@@ -37,7 +37,9 @@ app.use(cors({
   },
   credentials: true,
 }));
-
+app.get('/', (req, res) => {
+  res.send('Backend API is running successfully!');
+});
 app.use('/api/auth',     authRoutes);
 app.use('/api/users',    userRoutes);
 app.use('/api/products', productRoutes);
